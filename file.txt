@@ -1,2 +1,4 @@
+"This the test file"
+"trying to test merge conflits"
 "This is the test file"
 "This was the second sentence"
