@@ -1,1 +1,2 @@
-"This the test file"
+"This is the test file"
+"This was the second sentence"
